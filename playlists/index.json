@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 05:53:57Z",
+  "generated_at": "2026-11-29 15:10:34Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -90,7 +90,7 @@
       "name": "Roku TV (All Regions - Categorized)",
       "file": "roku_all.m3u8",
       "file_m3u": "roku_all.m3u",
-      "channels_count": 259,
+      "channels_count": 257,
       "categories": {
         "News & Weather": 28,
         "Sports & Racing": 46,
@@ -98,7 +98,7 @@
         "Animation & Anime": 1,
         "Kids & Family": 6,
         "Comedy & Stand-up": 13,
-        "Crime & Mystery": 15,
+        "Crime & Mystery": 13,
         "Documentary & Nature": 4,
         "Lifestyle, Food & Travel": 14,
         "Music & Audio": 12,
@@ -210,8 +210,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 3528,
-    "total_raw_scanned": 4592,
+    "total_unique_channels": 3527,
+    "total_raw_scanned": 4590,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",
