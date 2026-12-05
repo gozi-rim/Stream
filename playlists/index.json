@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 12:58:16Z",
+  "generated_at": "2026-12-05 21:43:59Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -142,7 +142,7 @@
       "name": "Global / All Channels (MJH)",
       "file": "mjh_all.m3u8",
       "file_m3u": "mjh_all.m3u",
-      "channels_count": 206,
+      "channels_count": 207,
       "categories": {
         "News & Weather": 12,
         "Sports & Racing": 10,
@@ -157,7 +157,7 @@
         "Reality & Game Shows": 3,
         "Classic TV & Sitcoms": 1,
         "Drama & Series": 2,
-        "Entertainment": 141
+        "Entertainment": 142
       },
       "epg_url": "https://i.mjh.nz/all/epg.xml.gz",
       "upstream_url": "https://i.mjh.nz/all/raw-tv.m3u8",
@@ -210,8 +210,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 3724,
-    "total_raw_scanned": 4926,
+    "total_unique_channels": 3725,
+    "total_raw_scanned": 4927,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",

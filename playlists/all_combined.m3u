@@ -11164,6 +11164,11 @@ https://live-manifest.production-public.tubi.io/live/b23f9350-c7d3-4852-957a-f36
 #EXTINF:-1 tvg-id="618769" tvg-logo="https://canvas-lb.tubitv.com/opts/YAfPU12DnQ_fGA==/ea1dac01-4dff-4d55-b64f-934e40c15467/CHgQeDoFMS4xLjlAAQ==" group-title="Entertainment",WSB Atlanta
 https://live-manifest.production-public.tubi.io/live/f9786bee-cb3d-4fac-a9c9-9181dd288ede/playlist.m3u8
 
+#EXTINF:-1 channel-id="mjh-misc515-fast" tvg-id="mjh-misc515-fast" tvg-logo="https://i.mjh.nz/.images/auto-misc515-fast-8f17fe.png" group-title="Entertainment" , WSL Championship Tour
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://i.mjh.nz/.r/misc515-fast.m3u8
+
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-61f9a6aec68d91e31d4cc86e" tvg-id="6a1610bebdf296985fd95603-61f9a6aec68d91e31d4cc86e" tvg-chno="" tvg-name="WSOC Channel 9" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4bca5094-21a4-4a04-9616-427bcb2f06f7/WSOC_-_Channel_Logo_-_Dark_-_Matthew_Dominguez.png" group-title="Entertainment",WSOC Channel 9
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-61f9a6aec68d91e31d4cc86e/?X-Plex-Token=eSed4-D2xyX-yZSnrcEv
 
