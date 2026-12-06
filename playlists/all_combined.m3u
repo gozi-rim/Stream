@@ -6792,7 +6792,7 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-688d3402a6fe
 #EXTINF:-1 channel-id="FRBD4800001P4-fr" tvg-id="FRBD4800001P4" tvg-chno="4354" tvg-name="J'irai dormir chez vous" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4800001P4_20261201T053342SQUARE.png" group-title="Entertainment",J'irai dormir chez vous
 https://jmp2.uk/stvp-FRBD4800001P4
 
-#EXTINF:-1 channel-id="mjh-mood-1289" tvg-id="mjh-mood-1289" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1762940270646.png" group-title="Entertainment" , J2
+#EXTINF:-1 channel-id="mjh-mood-1289" tvg-id="mjh-mood-1289" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1762940270646.png" group-title="Entertainment" , J2 (TV)
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/mood-1289.m3u8
@@ -6895,7 +6895,7 @@ https://live-manifest.production-public.tubi.io/live/8a2841ab-5bd2-41d1-b93f-ce5
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6ae2860173700d3e4f499bf5" tvg-id="6a1610bebdf296985fd95603-6ae2860173700d3e4f499bf5" tvg-chno="" tvg-name="Judy Justice" tvg-logo="https://provider-static.plex.tv/epg/cms/production/14db474d-dc83-4fd4-b33a-1111e63ec96d/JudyJustice_Plex_Logo_White-_Carl_Hoffelder.png" group-title="Entertainment",Judy Justice
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae2860173700d3e4f499bf5/?X-Plex-Token=eSed4-D2xyX-yZSnrcEv
 
-#EXTINF:-1 channel-id="mjh-mood-1290" tvg-id="mjh-mood-1290" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1744244355255.png" tvg-chno="38" group-title="Entertainment" , JuiceTV
+#EXTINF:-1 channel-id="mjh-mood-1290" tvg-id="mjh-mood-1290" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1744244355255.png" tvg-chno="38" group-title="Entertainment" , Juice (TV)
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/mood-1290.m3u8
@@ -7558,7 +7558,7 @@ https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
 #EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-6ad29fe25374a1e72d134649" tvg-id="647f8d22a2fc3fadb4721685-6ad29fe25374a1e72d134649" tvg-chno="" tvg-name="Mega Machines" tvg-logo="https://provider-static.plex.tv/epg/cms/production/368f0a2f-2a0e-4fa5-8704-19a094b408a3/MMC_logo_dark-bg_1500x1000.png" group-title="Entertainment",Mega Machines
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ad29fe25374a1e72d134649/?X-Plex-Token=eSed4-D2xyX-yZSnrcEv
 
-#EXTINF:-1 channel-id="mjh-mood-1288" tvg-id="mjh-mood-1288" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1744280017572.png" group-title="Entertainment" , Melo
+#EXTINF:-1 channel-id="mjh-mood-1288" tvg-id="mjh-mood-1288" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1744280017572.png" group-title="Entertainment" , Melo (TV)
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/mood-1288.m3u8
@@ -10264,7 +10264,7 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-698a78e0d77c
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-5fe27da18cdd46002d85efed" tvg-id="6a1610bebdf296985fd95603-5fe27da18cdd46002d85efed" tvg-chno="" tvg-name="The Grio" tvg-logo="https://provider-static.plex.tv/e/epg/channels/logos/gracenote/e2b22c28c76774811fcd7847400aeda6.png" group-title="Entertainment",The Grio
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fe27da18cdd46002d85efed/?X-Plex-Token=eSed4-D2xyX-yZSnrcEv
 
-#EXTINF:-1 channel-id="mjh-mood-1287" tvg-id="mjh-mood-1287" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1743730111010.png" group-title="Entertainment" , The Groat
+#EXTINF:-1 channel-id="mjh-mood-1287" tvg-id="mjh-mood-1287" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1796517050156160522.png" group-title="Entertainment" , The Groat (TV)
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/mood-1287.m3u8
@@ -11050,7 +11050,7 @@ https://i.mjh.nz/.r/10-wildest.m3u8
 #EXTINF:-1 channel-id="US1900013Z7-us" tvg-id="US1900013Z7" tvg-chno="1578" tvg-name="Wildfire" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1900013Z7_20260421T133738SQUARE.png" group-title="Entertainment",Wildfire
 https://jmp2.uk/stvp-US1900013Z7
 
-#EXTINF:-1 channel-id="mjh-mood-1286" tvg-id="mjh-mood-1286" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1796033565490623324.png" tvg-chno="39" group-title="Entertainment" , Wildflower
+#EXTINF:-1 channel-id="mjh-mood-1286" tvg-id="mjh-mood-1286" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1796033565490623324.png" tvg-chno="39" group-title="Entertainment" , Wildflower (TV)
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/mood-1286.m3u8
