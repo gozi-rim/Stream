@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 07:22:39Z",
+  "generated_at": "2026-12-11 01:09:42Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -35,7 +35,7 @@
       "name": "Pluto TV (All Regions - Categorized)",
       "file": "plutotv_all.m3u8",
       "file_m3u": "plutotv_all.m3u",
-      "channels_count": 1620,
+      "channels_count": 1621,
       "categories": {
         "News & Weather": 72,
         "Sports & Racing": 35,
@@ -51,7 +51,7 @@
         "Classic TV & Sitcoms": 14,
         "Drama & Series": 35,
         "Gaming & Tech": 1,
-        "Entertainment": 1094
+        "Entertainment": 1095
       },
       "epg_url": "https://i.mjh.nz/PlutoTV/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u",
@@ -90,7 +90,7 @@
       "name": "Roku TV (All Regions - Categorized)",
       "file": "roku_all.m3u8",
       "file_m3u": "roku_all.m3u",
-      "channels_count": 254,
+      "channels_count": 255,
       "categories": {
         "News & Weather": 28,
         "Sports & Racing": 46,
@@ -106,7 +106,7 @@
         "Classic TV & Sitcoms": 1,
         "Drama & Series": 1,
         "Gaming & Tech": 1,
-        "Entertainment": 86
+        "Entertainment": 87
       },
       "epg_url": "https://i.mjh.nz/Roku/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u",
@@ -117,7 +117,7 @@
       "name": "Tubi TV (All Regions - Categorized)",
       "file": "tubi_all.m3u8",
       "file_m3u": "tubi_all.m3u",
-      "channels_count": 177,
+      "channels_count": 179,
       "categories": {
         "News & Weather": 12,
         "Sports & Racing": 17,
@@ -131,7 +131,7 @@
         "Reality & Game Shows": 4,
         "Classic TV & Sitcoms": 5,
         "Drama & Series": 2,
-        "Entertainment": 87
+        "Entertainment": 89
       },
       "epg_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u",
@@ -142,7 +142,7 @@
       "name": "Global / All Channels (MJH)",
       "file": "mjh_all.m3u8",
       "file_m3u": "mjh_all.m3u",
-      "channels_count": 158,
+      "channels_count": 160,
       "categories": {
         "News & Weather": 12,
         "Sports & Racing": 9,
@@ -153,7 +153,7 @@
         "Lifestyle, Food & Travel": 8,
         "Music & Audio": 5,
         "Drama & Series": 1,
-        "Entertainment": 112
+        "Entertainment": 114
       },
       "epg_url": "https://i.mjh.nz/all/epg.xml.gz",
       "upstream_url": "https://i.mjh.nz/all/raw-tv.m3u8",
@@ -206,8 +206,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 3607,
-    "total_raw_scanned": 4789,
+    "total_unique_channels": 3612,
+    "total_raw_scanned": 4795,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",

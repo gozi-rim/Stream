@@ -360,6 +360,11 @@ https://i.mjh.nz/.r/art-fast.m3u8
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/ausbiz-fast.m3u8
 
+#EXTINF:-1 channel-id="mjh-aussietreasurehunters-fast" tvg-id="mjh-aussietreasurehunters-fast" tvg-logo="https://i.mjh.nz/.images/auto-aussietreasurehunters-fast-aaabcf.png" group-title="Entertainment" , Aussie Treasure Hunters
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://i.mjh.nz/.r/aussietreasurehunters-fast.m3u8
+
 #EXTINF:-1 channel-id="mjh-sky-fast3" tvg-id="mjh-sky-fast3" tvg-logo="https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/5Z2Ys82fuOd44NeA08xHcn/d5a345204a1bee6ff31f52bc85b0b593/Logo.png" group-title="Entertainment" , Below Deck Vault
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
@@ -664,6 +669,11 @@ https://i.mjh.nz/.r/prime.m3u8
 #EXTVLCOPT:http-referrer=https://player.castr.com/
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 https://i.mjh.nz/.r/snowy-mountains.m3u8
+
+#EXTINF:-1 channel-id="mjh-sonsanddaughters-fast" tvg-id="mjh-sonsanddaughters-fast" tvg-logo="https://i.mjh.nz/.images/auto-sonsanddaughters-fast-c3a598.png" group-title="Entertainment" , Sons and Daughters
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://i.mjh.nz/.r/sonsanddaughters-fast.m3u8
 
 #EXTINF:-1 channel-id="mjh-surveillancecentral-fast" tvg-id="mjh-surveillancecentral-fast" tvg-logo="https://i.mjh.nz/.images/auto-surveillancecentral-fast-4eeefa.png" group-title="Entertainment" , Surveillance Central
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
