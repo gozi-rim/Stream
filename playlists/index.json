@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 01:57:26Z",
+  "generated_at": "2026-12-16 13:20:42Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -142,18 +142,22 @@
       "name": "Global / All Channels (MJH)",
       "file": "mjh_all.m3u8",
       "file_m3u": "mjh_all.m3u",
-      "channels_count": 148,
+      "channels_count": 205,
       "categories": {
-        "News & Weather": 12,
+        "News & Weather": 13,
         "Sports & Racing": 9,
-        "Movies & Cinema": 3,
-        "Kids & Family": 3,
+        "Movies & Cinema": 5,
+        "Animation & Anime": 1,
+        "Kids & Family": 4,
         "Comedy & Stand-up": 1,
-        "Crime & Mystery": 4,
+        "Crime & Mystery": 9,
+        "Documentary & Nature": 1,
         "Lifestyle, Food & Travel": 8,
-        "Music & Audio": 4,
-        "Drama & Series": 1,
-        "Entertainment": 103
+        "Music & Audio": 7,
+        "Reality & Game Shows": 2,
+        "Classic TV & Sitcoms": 1,
+        "Drama & Series": 2,
+        "Entertainment": 142
       },
       "epg_url": "https://i.mjh.nz/all/epg.xml.gz",
       "upstream_url": "https://i.mjh.nz/all/raw-tv.m3u8",
@@ -198,7 +202,7 @@
       "name": "Popular Favorites (Curated Best)",
       "file": "popular_favorites.m3u8",
       "file_m3u": "popular_favorites.m3u",
-      "channels_count": 249,
+      "channels_count": 250,
       "epg_url": "https://i.mjh.nz/SamsungTVPlus/all.xml.gz,https://i.mjh.nz/PlutoTV/all.xml.gz,https://i.mjh.nz/Plex/all.xml.gz,https://i.mjh.nz/Roku/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://i.mjh.nz/all/epg.xml.gz,https://i.mjh.nz/world/epg.xml.gz,https://i.mjh.nz/DStv/za.xml.gz",
       "status": "active"
     }
@@ -206,8 +210,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 3614,
-    "total_raw_scanned": 4798,
+    "total_unique_channels": 3648,
+    "total_raw_scanned": 4855,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",
