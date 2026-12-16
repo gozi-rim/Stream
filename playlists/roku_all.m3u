@@ -87,6 +87,9 @@ https://jmp2.uk/rok-d53b1fb8c41f574387cde82d084515ea.m3u8
 #EXTINF:-1 channel-id="45d1a1d195389ccd95894d31b7d8627d" tvg-id="45d1a1d195389ccd95894d31b7d8627d" tvg-chno="620" tvg-name="AYM Sports 3 USA" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/45d1a1d195389ccd95894d31b7d8627d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783653182084_logo_aym3_UHD_channel_identifier_260x147.png" group-title="Sports & Racing",AYM Sports 3 USA
 https://jmp2.uk/rok-45d1a1d195389ccd95894d31b7d8627d.m3u8
 
+#EXTINF:-1 channel-id="95f8b0c975d1ed29578b6d499928cbd1" tvg-id="95f8b0c975d1ed29578b6d499928cbd1" tvg-chno="4363" tvg-name="Bargain Hunt" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/95f8b0c975d1ed29578b6d499928cbd1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794004016949_ROKU_BARGAIN_HUNT_HUD_LOGO_260x147.png" group-title="Sports & Racing",Bargain Hunt
+https://jmp2.uk/rok-95f8b0c975d1ed29578b6d499928cbd1.m3u8
+
 #EXTINF:-1 channel-id="9210a8fbeab66e9d1ce20c187804ee7d" tvg-id="9210a8fbeab66e9d1ce20c187804ee7d" tvg-chno="1209" tvg-name="Bassmaster" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/9210a8fbeab66e9d1ce20c187804ee7d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1749678868866_BassmasterChannel_InfoHUDChannelIdentifier_260x147.png" group-title="Sports & Racing",Bassmaster
 https://jmp2.uk/rok-9210a8fbeab66e9d1ce20c187804ee7d.m3u8
 
@@ -174,6 +177,9 @@ https://jmp2.uk/rok-a208207740dabd5e846e107b84db9123.m3u8
 #EXTINF:-1 channel-id="c5e8a74546771de365652cd053f73351" tvg-id="c5e8a74546771de365652cd053f73351" tvg-chno="1205" tvg-name="Red Bull TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c5e8a74546771de365652cd053f73351/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1747061731258_260x147_hud_rbtv_logo.png" group-title="Sports & Racing",Red Bull TV
 https://jmp2.uk/rok-c5e8a74546771de365652cd053f73351.m3u8
 
+#EXTINF:-1 channel-id="fce0a9a6ddc2ab7d44ecfea7037180b3" tvg-id="fce0a9a6ddc2ab7d44ecfea7037180b3" tvg-chno="1216" tvg-name="Ski & Snowboard World Cup" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/fce0a9a6ddc2ab7d44ecfea7037180b3/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794004568042_S_SWC_HUD_logo_260x147_centre_aligned.png" group-title="Sports & Racing",Ski & Snowboard World Cup
+https://jmp2.uk/rok-fce0a9a6ddc2ab7d44ecfea7037180b3.m3u8
+
 #EXTINF:-1 channel-id="62f1cd0d4c395a2a8ab72cff688666a0" tvg-id="62f1cd0d4c395a2a8ab72cff688666a0" tvg-chno="810" tvg-name="SPORTSGRID" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/62f1cd0d4c395a2a8ab72cff688666a0/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1668537442136_ROKU-SPORTSGRID-LIVE-HUD-LOGO-EFEFEF.png" group-title="Sports & Racing",SPORTSGRID
 https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8
 
@@ -221,9 +227,6 @@ https://jmp2.uk/rok-302d8d86738c0ab83d0ca3a5e2df3492.m3u8
 
 #EXTINF:-1 channel-id="f99fa811e587e924c1aeebfe3d7f575f" tvg-id="f99fa811e587e924c1aeebfe3d7f575f" tvg-chno="5112" tvg-name="Z Nation" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f99fa811e587e924c1aeebfe3d7f575f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1736192889275_ZNation_HUDlogo_centered_260x147.png" group-title="Sports & Racing",Z Nation
 https://jmp2.uk/rok-f99fa811e587e924c1aeebfe3d7f575f.m3u8
-
-#EXTINF:-1 channel-id="5396bbd4038fd1901a9a7a63af4f2441" tvg-id="5396bbd4038fd1901a9a7a63af4f2441" tvg-chno="5108" tvg-name="Andromeda" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5396bbd4038fd1901a9a7a63af4f2441/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787712267766_Andromeda_HUDlogo_centered_260x147.png" group-title="Movies & Cinema",Andromeda
-https://jmp2.uk/rok-5396bbd4038fd1901a9a7a63af4f2441.m3u8
 
 #EXTINF:-1 channel-id="a4c928aa7928e5703f2918ef18904463" tvg-id="a4c928aa7928e5703f2918ef18904463" tvg-chno="5114" tvg-name="Cine en Español" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a4c928aa7928e5703f2918ef18904463/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787712658573_CINE-EN-ESPANOL_Logo__efefef_260x147px.png" group-title="Movies & Cinema",Cine en Español
 https://jmp2.uk/rok-a4c928aa7928e5703f2918ef18904463.m3u8
@@ -335,6 +338,9 @@ https://jmp2.uk/rok-e3cd976116d5578ab9be32baa738ade2.m3u8
 
 #EXTINF:-1 channel-id="bdb3cb29453a137748dfaeadae2f9d2b" tvg-id="bdb3cb29453a137748dfaeadae2f9d2b" tvg-chno="5034" tvg-name="TV Amor" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/bdb3cb29453a137748dfaeadae2f9d2b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1765320641655_jira-generated-image-static-b6689660-306d-406e-adcb-d123fd2f979c.png" group-title="Comedy & Stand-up",TV Amor
 https://jmp2.uk/rok-bdb3cb29453a137748dfaeadae2f9d2b.m3u8
+
+#EXTINF:-1 channel-id="f668a99498363fe999f54cb097ae4163" tvg-id="f668a99498363fe999f54cb097ae4163" tvg-chno="5126" tvg-name="Archivos Forenses" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f668a99498363fe999f54cb097ae4163/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794005617097_ArchivosForenses_HUDlogo_centered_260x147.png" group-title="Crime & Mystery",Archivos Forenses
+https://jmp2.uk/rok-f668a99498363fe999f54cb097ae4163.m3u8
 
 #EXTINF:-1 channel-id="0141916713c53d074650f14e2c9ff61e" tvg-id="0141916713c53d074650f14e2c9ff61e" tvg-chno="2505" tvg-name="Britbox Mysteries" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0141916713c53d074650f14e2c9ff61e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1786387368055_ROKU_BBX_MYST_HUD_LOGO_260x147.png" group-title="Crime & Mystery",Britbox Mysteries
 https://jmp2.uk/rok-0141916713c53d074650f14e2c9ff61e.m3u8
@@ -462,6 +468,9 @@ https://jmp2.uk/rok-f8f717f72440fb688192f83faa71a8ab.m3u8
 #EXTINF:-1 channel-id="d12329eda6e3dcc1f42ce2a350a4623d" tvg-id="d12329eda6e3dcc1f42ce2a350a4623d" tvg-chno="6204" tvg-name="Stingray Naturescape" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d12329eda6e3dcc1f42ce2a350a4623d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260369972_Stingray_naturescape_HUDlogo_centered_260x147.png" group-title="Music & Audio",Stingray Naturescape
 https://jmp2.uk/rok-d12329eda6e3dcc1f42ce2a350a4623d.m3u8
 
+#EXTINF:-1 channel-id="85cd1245cb426c4f6d1a98700b2a3ca1" tvg-id="85cd1245cb426c4f6d1a98700b2a3ca1" tvg-chno="5125" tvg-name="Stingray Pop Mexicano 80s" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/85cd1245cb426c4f6d1a98700b2a3ca1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794004904908_StingrayPopMexicano80s_HUDlogo_centered_260x147.png" group-title="Music & Audio",Stingray Pop Mexicano 80s
+https://jmp2.uk/rok-85cd1245cb426c4f6d1a98700b2a3ca1.m3u8
+
 #EXTINF:-1 channel-id="8b564fb868f8f1d49a1986123724ef18" tvg-id="8b564fb868f8f1d49a1986123724ef18" tvg-chno="6206" tvg-name="Stingray Stargaze" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8b564fb868f8f1d49a1986123724ef18/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260428060_StingrayStargaze_HUDlogo_centered_260x147.png" group-title="Music & Audio",Stingray Stargaze
 https://jmp2.uk/rok-8b564fb868f8f1d49a1986123724ef18.m3u8
 
@@ -497,6 +506,9 @@ https://jmp2.uk/rok-dacd8aab4ff68232ed9d452aa706e2e6.m3u8
 
 #EXTINF:-1 channel-id="92b50144a69f5862a6d398c478fa6aa0" tvg-id="92b50144a69f5862a6d398c478fa6aa0" tvg-chno="1520" tvg-name="Johnny Carson TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/92b50144a69f5862a6d398c478fa6aa0/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1653092678249_JCARTVChannel_RokuLogo_260x147.png" group-title="Classic TV & Sitcoms",Johnny Carson TV
 https://jmp2.uk/rok-92b50144a69f5862a6d398c478fa6aa0.m3u8
+
+#EXTINF:-1 channel-id="b303cec301d263aec839829966112628" tvg-id="b303cec301d263aec839829966112628" tvg-chno="2517" tvg-name="BBC Drama" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b303cec301d263aec839829966112628/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794003987416_ROKU_BBC_DRAMA_HUD_LOGO_260x147.png" group-title="Drama & Series",BBC Drama
+https://jmp2.uk/rok-b303cec301d263aec839829966112628.m3u8
 
 #EXTINF:-1 channel-id="d1e4e369eda359c897e1fdfd8286b19b" tvg-id="d1e4e369eda359c897e1fdfd8286b19b" tvg-chno="2506" tvg-name="Midsomer Murders" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d1e4e369eda359c897e1fdfd8286b19b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1663971266370_MIDSOMER_MURDERS_260Wx147H_EPG_IMAGE_HUD_2.png" group-title="Drama & Series",Midsomer Murders
 https://jmp2.uk/rok-d1e4e369eda359c897e1fdfd8286b19b.m3u8
@@ -647,9 +659,6 @@ https://jmp2.uk/rok-bcd2f34b280f5bae874ed3b487a96e96.m3u8
 
 #EXTINF:-1 channel-id="93f5a4f02ad22cf28104ffc6726e9e82" tvg-id="93f5a4f02ad22cf28104ffc6726e9e82" tvg-chno="2525" tvg-name="Murdoch Mysteries" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/93f5a4f02ad22cf28104ffc6726e9e82/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787963205316_MurdochMysteries_Roku_HUD_efefef.png" group-title="Entertainment",Murdoch Mysteries
 https://jmp2.uk/rok-93f5a4f02ad22cf28104ffc6726e9e82.m3u8
-
-#EXTINF:-1 channel-id="f04f8db430242735a3270d72f0091a73" tvg-id="f04f8db430242735a3270d72f0091a73" tvg-chno="5120" tvg-name="Mutant X" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f04f8db430242735a3270d72f0091a73/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161966872_mutant_x_logo_hud.png" group-title="Entertainment",Mutant X
-https://jmp2.uk/rok-f04f8db430242735a3270d72f0091a73.m3u8
 
 #EXTINF:-1 channel-id="098bce44be895630a3e437516fe70853" tvg-id="098bce44be895630a3e437516fe70853" tvg-chno="5031" tvg-name="Naturaleza Salvaje" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/098bce44be895630a3e437516fe70853/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704747063109_NaturalezaSalvaje_Image_HUD2.png" group-title="Entertainment",Naturaleza Salvaje
 https://jmp2.uk/rok-098bce44be895630a3e437516fe70853.m3u8
