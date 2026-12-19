@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 04:03:38Z",
+  "generated_at": "2026-12-19 11:33:38Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -7,7 +7,7 @@
       "name": "Samsung TV Plus (All Regions - Categorized)",
       "file": "samsung_all.m3u8",
       "file_m3u": "samsung_all.m3u",
-      "channels_count": 1631,
+      "channels_count": 1630,
       "categories": {
         "Nollywood & African TV": 1,
         "News & Weather": 78,
@@ -24,7 +24,7 @@
         "Classic TV & Sitcoms": 5,
         "Drama & Series": 22,
         "Gaming & Tech": 4,
-        "Entertainment": 1041
+        "Entertainment": 1040
       },
       "epg_url": "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
@@ -35,7 +35,7 @@
       "name": "Pluto TV (All Regions - Categorized)",
       "file": "plutotv_all.m3u8",
       "file_m3u": "plutotv_all.m3u",
-      "channels_count": 1639,
+      "channels_count": 1644,
       "categories": {
         "News & Weather": 72,
         "Sports & Racing": 36,
@@ -45,13 +45,13 @@
         "Comedy & Stand-up": 29,
         "Crime & Mystery": 60,
         "Documentary & Nature": 25,
-        "Lifestyle, Food & Travel": 30,
+        "Lifestyle, Food & Travel": 31,
         "Music & Audio": 66,
         "Reality & Game Shows": 26,
         "Classic TV & Sitcoms": 14,
         "Drama & Series": 35,
         "Gaming & Tech": 1,
-        "Entertainment": 1111
+        "Entertainment": 1115
       },
       "epg_url": "https://i.mjh.nz/PlutoTV/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u",
@@ -117,7 +117,7 @@
       "name": "Tubi TV (All Regions - Categorized)",
       "file": "tubi_all.m3u8",
       "file_m3u": "tubi_all.m3u",
-      "channels_count": 181,
+      "channels_count": 177,
       "categories": {
         "News & Weather": 11,
         "Sports & Racing": 17,
@@ -131,7 +131,7 @@
         "Reality & Game Shows": 4,
         "Classic TV & Sitcoms": 5,
         "Drama & Series": 2,
-        "Entertainment": 92
+        "Entertainment": 88
       },
       "epg_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u",
@@ -210,7 +210,7 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 3661,
+    "total_unique_channels": 3659,
     "total_raw_scanned": 4874,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
