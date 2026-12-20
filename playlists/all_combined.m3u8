@@ -9915,6 +9915,11 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a1acc57764
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-61f04d2bb01a6e8df3f72902" tvg-id="6a1610bebdf296985fd95603-61f04d2bb01a6e8df3f72902" tvg-chno="" tvg-name="Swerve Combat" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa449194-1789-42d6-8a03-55ef1e991c40/PLEX_1500x1000_Logo_Dark.png" group-title="Entertainment",Swerve Combat
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-61f04d2bb01a6e8df3f72902/?X-Plex-Token=H91sw-uFrU8jUZhSsvz7
 
+#EXTINF:-1 channel-id="mjh-sydney-hobart-yacht-race-2026-fast" tvg-id="mjh-sydney-hobart-yacht-race-2026-fast" tvg-logo="https://imageresizer.static9.net.au/pQXfDZ1_ptFMhh7IqkHhF_RP0IU=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F812829%2Frolexsydneyhobart_squircle.png" group-title="Entertainment" , Sydney Hobart Yacht Race 2026
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://i.mjh.nz/.r/sydney-hobart-yacht-race-2026-fast.m3u8
+
 #EXTINF:-1 channel-id="6578836cdfed030008ce5bdb-es" tvg-id="6578836cdfed030008ce5bdb" tvg-chno="200" tvg-name="Sí quiero ese vestido" tvg-logo="https://images.pluto.tv/channels/6578836cdfed030008ce5bdb/colorLogoPNG.png" group-title="Entertainment",Sí quiero ese vestido
 https://jmp2.uk/plu-6578836cdfed030008ce5bdb.m3u8
 
