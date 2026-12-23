@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 08:36:38Z",
+  "generated_at": "2026-12-23 17:02:30Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -35,7 +35,7 @@
       "name": "Pluto TV (All Regions - Categorized)",
       "file": "plutotv_all.m3u8",
       "file_m3u": "plutotv_all.m3u",
-      "channels_count": 1646,
+      "channels_count": 1645,
       "categories": {
         "News & Weather": 72,
         "Sports & Racing": 36,
@@ -51,7 +51,7 @@
         "Classic TV & Sitcoms": 14,
         "Drama & Series": 35,
         "Gaming & Tech": 1,
-        "Entertainment": 1117
+        "Entertainment": 1116
       },
       "epg_url": "https://i.mjh.nz/PlutoTV/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u",
@@ -90,14 +90,14 @@
       "name": "Roku TV (All Regions - Categorized)",
       "file": "roku_all.m3u8",
       "file_m3u": "roku_all.m3u",
-      "channels_count": 258,
+      "channels_count": 262,
       "categories": {
         "News & Weather": 28,
         "Sports & Racing": 48,
-        "Movies & Cinema": 17,
+        "Movies & Cinema": 18,
         "Animation & Anime": 1,
         "Kids & Family": 6,
-        "Comedy & Stand-up": 13,
+        "Comedy & Stand-up": 14,
         "Crime & Mystery": 16,
         "Documentary & Nature": 4,
         "Lifestyle, Food & Travel": 14,
@@ -106,7 +106,7 @@
         "Classic TV & Sitcoms": 1,
         "Drama & Series": 2,
         "Gaming & Tech": 1,
-        "Entertainment": 86
+        "Entertainment": 88
       },
       "epg_url": "https://i.mjh.nz/Roku/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u",
@@ -142,7 +142,7 @@
       "name": "Global / All Channels (MJH)",
       "file": "mjh_all.m3u8",
       "file_m3u": "mjh_all.m3u",
-      "channels_count": 206,
+      "channels_count": 205,
       "categories": {
         "News & Weather": 13,
         "Sports & Racing": 9,
@@ -157,7 +157,7 @@
         "Reality & Game Shows": 2,
         "Classic TV & Sitcoms": 1,
         "Drama & Series": 2,
-        "Entertainment": 143
+        "Entertainment": 142
       },
       "epg_url": "https://i.mjh.nz/all/epg.xml.gz",
       "upstream_url": "https://i.mjh.nz/all/raw-tv.m3u8",
@@ -210,8 +210,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 3759,
-    "total_raw_scanned": 4975,
+    "total_unique_channels": 3760,
+    "total_raw_scanned": 4977,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",
