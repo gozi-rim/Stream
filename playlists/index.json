@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 04:48:28Z",
+  "generated_at": "2026-12-26 12:32:05Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -62,7 +62,7 @@
       "name": "Plex TV (All Regions - Categorized)",
       "file": "plex_all.m3u8",
       "file_m3u": "plex_all.m3u",
-      "channels_count": 951,
+      "channels_count": 947,
       "categories": {
         "Nollywood & African TV": 1,
         "News & Weather": 36,
@@ -79,7 +79,7 @@
         "Classic TV & Sitcoms": 9,
         "Drama & Series": 14,
         "Gaming & Tech": 4,
-        "Entertainment": 573
+        "Entertainment": 569
       },
       "epg_url": "https://i.mjh.nz/Plex/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u",
@@ -117,7 +117,7 @@
       "name": "Tubi TV (All Regions - Categorized)",
       "file": "tubi_all.m3u8",
       "file_m3u": "tubi_all.m3u",
-      "channels_count": 177,
+      "channels_count": 181,
       "categories": {
         "News & Weather": 11,
         "Sports & Racing": 17,
@@ -131,7 +131,7 @@
         "Reality & Game Shows": 4,
         "Classic TV & Sitcoms": 5,
         "Drama & Series": 2,
-        "Entertainment": 88
+        "Entertainment": 92
       },
       "epg_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u",
@@ -142,7 +142,7 @@
       "name": "Global / All Channels (MJH)",
       "file": "mjh_all.m3u8",
       "file_m3u": "mjh_all.m3u",
-      "channels_count": 206,
+      "channels_count": 207,
       "categories": {
         "News & Weather": 13,
         "Sports & Racing": 9,
@@ -157,7 +157,7 @@
         "Reality & Game Shows": 2,
         "Classic TV & Sitcoms": 1,
         "Drama & Series": 2,
-        "Entertainment": 143
+        "Entertainment": 144
       },
       "epg_url": "https://i.mjh.nz/all/epg.xml.gz",
       "upstream_url": "https://i.mjh.nz/all/raw-tv.m3u8",
@@ -210,8 +210,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 3666,
-    "total_raw_scanned": 4882,
+    "total_unique_channels": 3667,
+    "total_raw_scanned": 4883,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",
