@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 04:58:51Z",
+  "generated_at": "2026-12-28 15:42:10Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -117,9 +117,9 @@
       "name": "Tubi TV (All Regions - Categorized)",
       "file": "tubi_all.m3u8",
       "file_m3u": "tubi_all.m3u",
-      "channels_count": 177,
+      "channels_count": 176,
       "categories": {
-        "News & Weather": 11,
+        "News & Weather": 12,
         "Sports & Racing": 17,
         "Movies & Cinema": 15,
         "Kids & Family": 3,
@@ -131,7 +131,7 @@
         "Reality & Game Shows": 4,
         "Classic TV & Sitcoms": 5,
         "Drama & Series": 2,
-        "Entertainment": 88
+        "Entertainment": 86
       },
       "epg_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u",
@@ -210,8 +210,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 3662,
-    "total_raw_scanned": 4878,
+    "total_unique_channels": 3660,
+    "total_raw_scanned": 4877,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",
