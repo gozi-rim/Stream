@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 02:11:56Z",
+  "generated_at": "2026-12-31 11:57:21Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -7,14 +7,14 @@
       "name": "Samsung TV Plus (All Regions - Categorized)",
       "file": "samsung_all.m3u8",
       "file_m3u": "samsung_all.m3u",
-      "channels_count": 2292,
+      "channels_count": 2280,
       "categories": {
         "Nollywood & African TV": 2,
         "News & Weather": 184,
-        "Sports & Racing": 78,
-        "Movies & Cinema": 150,
+        "Sports & Racing": 75,
+        "Movies & Cinema": 148,
         "Animation & Anime": 12,
-        "Kids & Family": 36,
+        "Kids & Family": 37,
         "Comedy & Stand-up": 32,
         "Crime & Mystery": 48,
         "Documentary & Nature": 47,
@@ -24,7 +24,7 @@
         "Classic TV & Sitcoms": 6,
         "Drama & Series": 26,
         "Gaming & Tech": 4,
-        "Entertainment": 1501
+        "Entertainment": 1493
       },
       "epg_url": "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
@@ -35,23 +35,23 @@
       "name": "Pluto TV (All Regions - Categorized)",
       "file": "plutotv_all.m3u8",
       "file_m3u": "plutotv_all.m3u",
-      "channels_count": 1646,
+      "channels_count": 1628,
       "categories": {
         "News & Weather": 72,
         "Sports & Racing": 36,
-        "Movies & Cinema": 84,
+        "Movies & Cinema": 82,
         "Animation & Anime": 14,
         "Kids & Family": 36,
         "Comedy & Stand-up": 29,
-        "Crime & Mystery": 60,
-        "Documentary & Nature": 25,
+        "Crime & Mystery": 59,
+        "Documentary & Nature": 24,
         "Lifestyle, Food & Travel": 31,
         "Music & Audio": 67,
         "Reality & Game Shows": 26,
         "Classic TV & Sitcoms": 14,
         "Drama & Series": 35,
         "Gaming & Tech": 1,
-        "Entertainment": 1116
+        "Entertainment": 1102
       },
       "epg_url": "https://i.mjh.nz/PlutoTV/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u",
@@ -202,7 +202,7 @@
       "name": "Popular Favorites (Curated Best)",
       "file": "popular_favorites.m3u8",
       "file_m3u": "popular_favorites.m3u",
-      "channels_count": 257,
+      "channels_count": 256,
       "epg_url": "https://i.mjh.nz/SamsungTVPlus/all.xml.gz,https://i.mjh.nz/PlutoTV/all.xml.gz,https://i.mjh.nz/Plex/all.xml.gz,https://i.mjh.nz/Roku/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://i.mjh.nz/all/epg.xml.gz,https://i.mjh.nz/world/epg.xml.gz,https://i.mjh.nz/DStv/za.xml.gz",
       "status": "active"
     }
@@ -210,8 +210,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 4149,
-    "total_raw_scanned": 5542,
+    "total_unique_channels": 4126,
+    "total_raw_scanned": 5512,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",
