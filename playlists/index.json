@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 01:13:03Z",
+  "generated_at": "2027-01-01 09:21:35Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -128,10 +128,10 @@
       "name": "Global / All Channels (MJH)",
       "file": "mjh_all.m3u8",
       "file_m3u": "mjh_all.m3u",
-      "channels_count": 205,
+      "channels_count": 206,
       "categories": {
         "News & Weather": 13,
-        "Sports & Racing": 9,
+        "Sports & Racing": 10,
         "Movies & Cinema": 5,
         "Animation & Anime": 1,
         "Kids & Family": 4,
@@ -196,8 +196,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 4096,
-    "total_raw_scanned": 5333,
+    "total_unique_channels": 4097,
+    "total_raw_scanned": 5334,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",
