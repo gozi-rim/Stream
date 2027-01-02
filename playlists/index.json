@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 05:01:13Z",
+  "generated_at": "2027-01-02 13:06:58Z",
   "edition": "All-Region Global FAST (Deduplicated & High-Quality Edition)",
   "playlists": [
     {
@@ -7,7 +7,7 @@
       "name": "Samsung TV Plus (All Regions - Categorized)",
       "file": "samsung_all.m3u8",
       "file_m3u": "samsung_all.m3u",
-      "channels_count": 2280,
+      "channels_count": 2275,
       "categories": {
         "Nollywood & African TV": 2,
         "News & Weather": 184,
@@ -24,7 +24,7 @@
         "Classic TV & Sitcoms": 6,
         "Drama & Series": 26,
         "Gaming & Tech": 4,
-        "Entertainment": 1493
+        "Entertainment": 1488
       },
       "epg_url": "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
@@ -35,10 +35,10 @@
       "name": "Pluto TV (All Regions - Categorized)",
       "file": "plutotv_all.m3u8",
       "file_m3u": "plutotv_all.m3u",
-      "channels_count": 1625,
+      "channels_count": 1617,
       "categories": {
         "News & Weather": 72,
-        "Sports & Racing": 36,
+        "Sports & Racing": 35,
         "Movies & Cinema": 82,
         "Animation & Anime": 14,
         "Kids & Family": 36,
@@ -51,7 +51,7 @@
         "Classic TV & Sitcoms": 14,
         "Drama & Series": 35,
         "Gaming & Tech": 1,
-        "Entertainment": 1099
+        "Entertainment": 1092
       },
       "epg_url": "https://i.mjh.nz/PlutoTV/all.xml.gz",
       "upstream_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u",
@@ -128,7 +128,7 @@
       "name": "Global / All Channels (MJH)",
       "file": "mjh_all.m3u8",
       "file_m3u": "mjh_all.m3u",
-      "channels_count": 204,
+      "channels_count": 205,
       "categories": {
         "News & Weather": 13,
         "Sports & Racing": 9,
@@ -143,7 +143,7 @@
         "Reality & Game Shows": 2,
         "Classic TV & Sitcoms": 1,
         "Drama & Series": 2,
-        "Entertainment": 142
+        "Entertainment": 143
       },
       "epg_url": "https://i.mjh.nz/all/epg.xml.gz",
       "upstream_url": "https://i.mjh.nz/all/raw-tv.m3u8",
@@ -196,8 +196,8 @@
   "master_playlist": {
     "file": "all_combined.m3u8",
     "file_m3u": "all_combined.m3u",
-    "total_unique_channels": 4096,
-    "total_raw_scanned": 5331,
+    "total_unique_channels": 4085,
+    "total_raw_scanned": 5319,
     "epg_urls": [
       "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
       "https://i.mjh.nz/PlutoTV/all.xml.gz",
